@@ -1,0 +1,52 @@
+================================================================================
+CHARACTER TABLE - Constants and Special Characters
+================================================================================
+
+=== CONSTANTS ===
+Value                     | Type            | First Line
+--------------------------------------------------------------------------------
+
+--- INTEGER CONSTANTS ---
+100                       | INTEGER         | 3
+10                        | INTEGER         | 9
+20                        | INTEGER         | 10
+2                         | INTEGER         | 11
+1                         | INTEGER         | 13
+
+--- REAL CONSTANTS ---
+3.14                      | REAL            | 4
+
+--- NAMED CONSTANTS ---
+max                       | NAMED           | 3
+pi                        | NAMED           | 4
+
+
+=== SPECIAL CHARACTERS ===
+Character       | ASCII Code   | Category     | Count
+--------------------------------------------------------------------------------
+
+--- OPERATORS ---
+*               | 42           | OPERATOR     | 1
++               | 43           | OPERATOR     | 4
+-               | 45           | OPERATOR     | 1
+<               | 60           | OPERATOR     | 2
+=               | 61           | OPERATOR     | 9
+
+--- DELIMITERS ---
+,               | 44           | DELIMITER    | 1
+.               | 46           | DELIMITER    | 2
+:               | 58           | DELIMITER    | 9
+;               | 59           | DELIMITER    | 10
+
+================================================================================
+SUMMARY:
+Total Constants: 8
+  - Integer: 5
+  - Real: 1
+  - Named: 2
+
+Total Special Characters: 9
+  - Operators: 5
+  - Delimiters: 4
+  - Other: 0
+Total Special Character Occurrences: 39

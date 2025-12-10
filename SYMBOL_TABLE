@@ -1,0 +1,14 @@
+============================================================
+SYMBOL TABLE (Identifiers)
+============================================================
+Name                 | Type            | First Line
+------------------------------------------------------------
+exemple              | IDENTIFIER      | 1
+max                  | IDENTIFIER      | 3
+pi                   | IDENTIFIER      | 4
+x                    | IDENTIFIER      | 6
+z                    | IDENTIFIER      | 7
+y                    | IDENTIFIER      | 10
+i                    | IDENTIFIER      | 18
+============================================================
+Total Identifiers: 7

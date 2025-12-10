@@ -1,0 +1,22 @@
+programme exemple;
+constante
+    max = 100;
+    pi = 3.14;
+variable
+    x, 12y : entier;
+    z : reel;
+debut
+    x := 10;
+    y := 20;
+    z := x + y * 2;
+    si x < y alors
+        x := x + 1
+    sinon
+        y := y - 1;
+    tantque x < max faire
+        x := x + 1;
+    pour i allant de 1 a 10 faire
+        debut
+            y := y + i
+        fin
+fin.
